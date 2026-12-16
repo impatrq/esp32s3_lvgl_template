@@ -24,3 +24,7 @@ void lvgl_ui_start(void)
 
     lv_timer_create(ui_step_timer_cb, UI_STEP_PERIOD_MS, NULL);
 }
+void lvgl_ui_update_sensor_data(const ui_sensor_data_t *data)
+{
+    ui_update_sensor_data(data);
+}
